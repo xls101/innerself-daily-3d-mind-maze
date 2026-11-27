@@ -1,0 +1,198 @@
+{
+  "format": "InnerSelf_Anim_v1",
+  "frameSize": [
+    64,
+    64
+  ],
+  "anchor": [
+    32,
+    58
+  ],
+  "frameRate": 12,
+  "directions": {
+    "front": {
+      "static": "hero_front.png",
+      "shadowStatic": "shadow_front.png",
+      "frames": [
+        {
+          "index": 0,
+          "bobY": 0,
+          "legPhase": 0.0
+        },
+        {
+          "index": 1,
+          "bobY": -1,
+          "legPhase": 0.25
+        },
+        {
+          "index": 2,
+          "bobY": 0,
+          "legPhase": 0.5
+        },
+        {
+          "index": 3,
+          "bobY": 1,
+          "legPhase": 0.75
+        },
+        {
+          "index": 4,
+          "bobY": 0,
+          "legPhase": 1.0
+        },
+        {
+          "index": 5,
+          "bobY": -1,
+          "legPhase": 1.25
+        },
+        {
+          "index": 6,
+          "bobY": 0,
+          "legPhase": 1.5
+        },
+        {
+          "index": 7,
+          "bobY": 1,
+          "legPhase": 1.75
+        }
+      ]
+    },
+    "back": {
+      "static": "hero_back.png",
+      "shadowStatic": "shadow_back.png",
+      "frames": [
+        {
+          "index": 0,
+          "bobY": 0,
+          "legPhase": 0.0
+        },
+        {
+          "index": 1,
+          "bobY": -1,
+          "legPhase": 0.25
+        },
+        {
+          "index": 2,
+          "bobY": 0,
+          "legPhase": 0.5
+        },
+        {
+          "index": 3,
+          "bobY": -1,
+          "legPhase": 0.75
+        },
+        {
+          "index": 4,
+          "bobY": 0,
+          "legPhase": 1.0
+        },
+        {
+          "index": 5,
+          "bobY": -1,
+          "legPhase": 1.25
+        },
+        {
+          "index": 6,
+          "bobY": 0,
+          "legPhase": 1.5
+        },
+        {
+          "index": 7,
+          "bobY": -1,
+          "legPhase": 1.75
+        }
+      ]
+    },
+    "left": {
+      "static": "hero_left.png",
+      "shadowStatic": "shadow_left.png",
+      "frames": [
+        {
+          "index": 0,
+          "bobY": 0,
+          "legPhase": 0.0
+        },
+        {
+          "index": 1,
+          "bobY": -1,
+          "legPhase": 0.25
+        },
+        {
+          "index": 2,
+          "bobY": 0,
+          "legPhase": 0.5
+        },
+        {
+          "index": 3,
+          "bobY": -1,
+          "legPhase": 0.75
+        },
+        {
+          "index": 4,
+          "bobY": 0,
+          "legPhase": 1.0
+        },
+        {
+          "index": 5,
+          "bobY": -1,
+          "legPhase": 1.25
+        },
+        {
+          "index": 6,
+          "bobY": 0,
+          "legPhase": 1.5
+        },
+        {
+          "index": 7,
+          "bobY": -1,
+          "legPhase": 1.75
+        }
+      ]
+    },
+    "right": {
+      "static": "hero_right.png",
+      "shadowStatic": "shadow_right.png",
+      "frames": [
+        {
+          "index": 0,
+          "bobY": 0,
+          "legPhase": 0.0
+        },
+        {
+          "index": 1,
+          "bobY": -1,
+          "legPhase": 0.25
+        },
+        {
+          "index": 2,
+          "bobY": 0,
+          "legPhase": 0.5
+        },
+        {
+          "index": 3,
+          "bobY": -1,
+          "legPhase": 0.75
+        },
+        {
+          "index": 4,
+          "bobY": 0,
+          "legPhase": 1.0
+        },
+        {
+          "index": 5,
+          "bobY": -1,
+          "legPhase": 1.25
+        },
+        {
+          "index": 6,
+          "bobY": 0,
+          "legPhase": 1.5
+        },
+        {
+          "index": 7,
+          "bobY": -1,
+          "legPhase": 1.75
+        }
+      ]
+    }
+  }
+}

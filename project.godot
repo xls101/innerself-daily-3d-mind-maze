@@ -1,0 +1,44 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+
+config_version=5
+
+[application]
+
+config/name="Inner Self · 3D Mind Maze"
+config/description="Daily 3D Dual-Self Mind Maze for Reddit Devvit"
+run/main_scene="res://scenes/daily_mind_maze.tscn"
+config/features=PackedStringArray("4.2", "GL Compatibility")
+config/icon="res://assets/icon.png"
+config/custom_user_dir_name="inner-self-v10"
+
+[autoload]
+
+SaveData="*res://scripts/save_data.gd"
+AmbientBGM="*res://scripts/audio/ambient_bgm.gd"
+I18n="*res://scripts/data/i18n.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/dpi/allow_hidpi=true
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.0313726, 0.0470588, 0.0901961, 1)
+anti_aliasing/quality/msaa_3d=0
+anti_aliasing/quality/use_debanding=true
+anti_aliasing/quality/use_taa=false
+textures/canvas_textures/default_texture_filter=1
+
+[gui]
+
+theme/custom_font="res://assets/fonts/ui_font.ttf"
+

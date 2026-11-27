@@ -1,0 +1,28 @@
+# Godot/editor caches and local generated artifacts
+.godot/
+.DS_Store
+*.tmp
+*.log
+*.pyc
+__pycache__/
+*.tsbuildinfo
+/builds/
+/exports/
+
+# Dependencies, local authentication, and generated server output
+**/node_modules/
+.env
+.env.*
+devvit_app/.env
+devvit_app/dist/
+devvit_app/.git/
+
+# Private, incomplete submission copy: keep locally, not in public source
+/HACKATHON_SUBMISSION_PACK.md
+
+# Historical migration tools depend on external private projects.
+/tools/*
+!/tools/custom_web_nothreads_release.zip
+!/tools/custom_web_shell.html
+!/tools/shell.css
+!/tools/shell.js

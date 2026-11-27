@@ -1,0 +1,21 @@
+{
+  "name": "innerself-cube-2026",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Inner Self: Daily 3D Dual-Self Mind Maze for Reddit Game of the Day Hackathon 2026",
+  "scripts": {
+    "build": "node build-server.mjs",
+    "dev": "devvit playtest",
+    "upload": "NODE_OPTIONS=\"${NODE_OPTIONS:-} --import=./devvit-upload-gzip.mjs\" devvit upload",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.client.json --noEmit"
+  },
+  "dependencies": {
+    "@devvit/client": "^0.15.6",
+    "@devvit/public-api": "0.15.6"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  },
+  "license": "BSD-3-Clause"
+}
