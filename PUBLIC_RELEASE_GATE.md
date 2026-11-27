@@ -25,10 +25,10 @@ All three previously embedded desktop system font subsets (`Hiragino Sans GB W3`
 
 ## Remaining external acceptance & submission gates (require owner accounts / real phones)
 
-- New interactive post under latest test build on `r/innerself_cube_20_dev`: pending owner trigger and exact post URL.
+- New interactive post under **v0.0.9**: [2026-11-27 clean daily post](https://www.reddit.com/r/innerself_cube_20_dev/comments/1y6qjy3/inner_self_daily_3d_mind_maze_20261127_wallrub_to/) is published. Approved Redis reset succeeded (2562 keys, 365 dates, 2 user scopes; catalog preserved), and the old test post was moderator-removed.
 - Overseas Chrome CDN timing/encoding: pending real measurement (`T1`/`T2`/`T3` + `index.wasm` `Transferred` bytes).
 - Non-moderator Redditor account and native iOS/Android Reddit App checks: pending real device verification (`post-comment`, `setUserFlair` / mod flair settings, `UGC Shelf`, iOS long-press save).
-- GitHub push & public repo URL: pending owner remote setup & push.
+- GitHub repository: [xls101/innerself-daily-3d-mind-maze](https://github.com/xls101/innerself-daily-3d-mind-maze) created Public and empty. Push is in progress; do not claim source availability until verified.
 - Demo video (`<= 60s` on YouTube / Vimeo / supported host): pending live recording & upload.
 - Devpost form, official Feedback form, and `r/Devvit` Helpers post: pending owner submission.
 - `Best Ported Daily Game` claim: excluded unless owner supplies verifiable public pre-release proof.
