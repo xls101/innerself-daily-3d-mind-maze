@@ -6,13 +6,17 @@ A Reddit-native spatial puzzle built with **Godot 4.7.2** and **Devvit Web 0.15.
 
 ## Current release status
 
-- Read-only preflight on 2026-11-27 flagged proprietary font metadata in the inherited font subsets; this copy now replaces all three bundled `.ttf` files with verified **SIL Open Font License 1.1** subsets derived from upstream Google Noto fonts (see [`assets/fonts/OFL.txt`](assets/fonts/OFL.txt), [`LICENSE`](LICENSE), and [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md)).
+- Read-only preflight on 2026-11-27 flagged proprietary font metadata in the inherited font subsets; this copy replaces all three bundled `.ttf` files with verified **SIL Open Font License 1.1** subsets derived from upstream Google Noto fonts (see [`assets/fonts/OFL.txt`](assets/fonts/OFL.txt), [`LICENSE`](LICENSE), and [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md)).
 - The installed app is **v0.0.9** and remains **PRIVATE** in [r/innerself_cube_20_dev](https://www.reddit.com/r/innerself_cube_20_dev/). The [official hackathon FAQ](https://redditgameofday2026.devpost.com/) says publishing is not required and recommends waiting until after the event.
-- Community visibility was checked in Microsoft Edge on **2026-11-27**: the initial state was **Private**, **2 members**. The public-change request was submitted successfully and the signed-in live page subsequently displayed **Public**. InPrivate visitor validation is still blocked by Reddit's **Too Many Requests** response; no guest-play pass or final contest submission is claimed.
-- The clean **2026-11-27 / v0.0.9** interactive post is live: [Play today's cube](https://www.reddit.com/r/innerself_cube_20_dev/comments/1y6qjy3/inner_self_daily_3d_mind_maze_20261127_wallrub_to/). Before creating it, the approved moderator cleanup cleared **2562 Redis test keys across 365 dates and 2 user scopes** while preserving the frozen daily catalog; the historical 2026-11-26 test post was moderator-removed, not author-deleted.
-- The public source repository is [xls101/innerself-daily-3d-mind-maze](https://github.com/xls101/innerself-daily-3d-mind-maze); source push is pending in this continuation.
-- Non-moderator testing, native iOS/Android verification, production CDN measurements, demo recording/upload, and formal contest submission remain pending.
-- See [PUBLIC_RELEASE_GATE.md](PUBLIC_RELEASE_GATE.md) for the exact remaining external acceptance gates before public push or Devpost submission.
+- Community visibility was checked in Microsoft Edge on **2026-11-27**: the signed-in live page displays **Public**. Unauthenticated InPrivate visitor checks on **2026-11-30** hit Reddit's **Too Many Requests** / **"Prove your humanity"** anti-bot gate, so guest playback without login cannot be claimed locally.
+- The clean **v0.0.9** interactive post is live: [Play today's cube](https://www.reddit.com/r/innerself_cube_20_dev/comments/1y6qjy3/inner_self_daily_3d_mind_maze_20261127_wallrub_to/). Prior moderator cleanup cleared **2562 Redis test keys across 365 dates and 2 user scopes** while preserving the deterministic 365-day daily catalog, and moderator-removed the historical 2026-11-26 test post.
+- **Verified runtime & community evidence (2026-11-30, Edge desktop session)**:
+  - Cold boot telemetry: `T1 = 47,316 ms`, `T2 = 5,844 ms`, `T3 = 0 ms`, `Total = 53,160 ms`; cold `index.wasm` transfer: `17,148,395` transferred / `17,138,600` resource bytes (`HTTP 200`, `contentEncodingHeaderPresent: false`); `Console count: 0` (1 page error logged).
+  - Live `2026-11-30` (`Day 7 · Tower_3x3x7 · Par 14`) manual clear (`14/14` moves, `0` undos, `No Auto Solve`, `GOLD CLEAR`, `Streak: 2d`), live Reddit scorecard comment + flair (`★ Zero-Undo Gold Resonance`), and BFS-verified 3-move UGC challenge (`Cube_3x3 · Par 3`) published to the live Community Challenge Shelf.
+- **Demo video (`<= 60s`, Public)**: [Inner Self: Daily 3D Mind Maze — 58s 1080p Demo](https://youtu.be/mtLloEvrQAE)
+- **Public source repository**: [xls101/innerself-daily-3d-mind-maze](https://github.com/xls101/innerself-daily-3d-mind-maze) (`main` synced with release documentation and verified `v0.0.9` codebase).
+- **Remaining external hardware/third-party verification caveats**: native iOS/Android Reddit App device testing, non-moderator Redditor account verification, and overseas CDN edge encoding measurements require third-party devices/accounts outside this local environment.
+- See [PUBLIC_RELEASE_GATE.md](PUBLIC_RELEASE_GATE.md) for the full acceptance and disclosure checklist.
 
 ## The daily game
 
