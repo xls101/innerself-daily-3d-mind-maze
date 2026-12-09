@@ -1,22 +1,43 @@
 # Inner Self · Daily 3D Dual-Self Mind Maze
 
-**One move, two minds.** Use walls to break symmetry and solve a fresh 3D spatial cube puzzle every day — right inside Reddit.
+**One move, two minds.** Use walls to break symmetry and solve a fresh 3D spatial cube puzzle every day — playable directly in your browser or inside Reddit.
 
-[![Godot Engine 4.7.2](https://img.shields.io/badge/Godot-4.7.2-478CBF?logo=godotengine&logoColor=white)](./project.godot)
-[![Devvit Web 0.15.6](https://img.shields.io/badge/Reddit%20Devvit-0.15.6-FF4500?logo=reddit&logoColor=white)](./devvit_app/src/server.ts)
-[![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-blue.svg)](./LICENSE)
-[![Watch Demo](https://img.shields.io/badge/YouTube-58s%201080p%20Demo-FF0000?logo=youtube&logoColor=white)](https://youtu.be/mtLloEvrQAE)
-[![Play on Reddit](https://img.shields.io/badge/Play-Today's%20Cube%20(v0.0.9)-orange)](https://www.reddit.com/r/innerself_cube_20_dev/comments/1y6qjy3/inner_self_daily_3d_mind_maze_20261127_wallrub_to/)
+[![Play in Browser](https://img.shields.io/badge/Play%20Live%20in%20Browser-xls101.github.io-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xls101.github.io/innerself-daily-3d-mind-maze/)
+[![Watch Demo](https://img.shields.io/badge/YouTube-58s%201080p%20Demo-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/mtLloEvrQAE)
+[![Godot Engine 4.7.2](https://img.shields.io/badge/Godot-4.7.2-478CBF?style=flat-square&logo=godotengine&logoColor=white)](./project.godot)
+[![Devvit Web 0.15.6](https://img.shields.io/badge/Reddit%20Devvit-0.15.6-FF4500?style=flat-square&logo=reddit&logoColor=white)](./devvit_app/src/server.ts)
+[![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-blue.svg?style=flat-square)](./LICENSE)
+
+🕹 **[Play 365 Daily 3D Puzzles Live in Browser (Zero Login)](https://xls101.github.io/innerself-daily-3d-mind-maze/)** · 📺 **[58s 1080p YouTube Demo](https://youtu.be/mtLloEvrQAE)** · 🛸 **[Live Reddit Devvit Post (v0.0.9)](https://www.reddit.com/r/innerself_cube_20_dev/comments/1y6qjy3/inner_self_daily_3d_mind_maze_20261127_wallrub_to/)**
 
 A Reddit-native 3D spatial puzzle built with **Godot 4.7.2** and **Devvit Web 0.15.6**. One directional input guides two mirrored selves (**True Self** & **Shadow Self**); rubbing one against a wall while the other advances creates the signature **Wall-Rub Phase Shift**.
 
 <div align="center">
-  <a href="https://youtu.be/mtLloEvrQAE">
-    <img src="https://img.youtube.com/vi/mtLloEvrQAE/maxresdefault.jpg" alt="Inner Self: Daily 3D Dual-Self Mind Maze — 58s 1080p Demo" width="840" />
+  <a href="https://xls101.github.io/innerself-daily-3d-mind-maze/">
+    <img src="./docs/gameplay.gif" alt="Inner Self 3D Dual-Self Cube Gameplay Animation" width="820" />
   </a>
   <br />
-  <sub>▲ <b>Click to watch the 58-second 1080p demo on YouTube</b> (<a href="https://youtu.be/mtLloEvrQAE">youtu.be/mtLloEvrQAE</a>) · <a href="https://www.reddit.com/r/innerself_cube_20_dev/comments/1y6qjy3/inner_self_daily_3d_mind_maze_20261127_wallrub_to/">Play live post on Reddit (v0.0.9)</a></sub>
+  <sub>▲ Live Godot 4.7.2 WebGL2 gameplay — drag to orbit the 3D cube, move both mirrored selves at once, and rub walls to break symmetry. <a href="https://xls101.github.io/innerself-daily-3d-mind-maze/"><b>Click to play now</b></a></sub>
 </div>
+
+<br />
+
+<table>
+  <tr>
+    <td width="60%" align="center">
+      <img src="./docs/gameplay-3d.png" alt="Inner Self 3D Cube Dual Selves in Space" />
+      <br />
+      <sub><b>In-Game 3D Cube &amp; Portals</b> — Dual selves standing on independent cube faces above cosmic nebula backdrop.</sub>
+    </td>
+    <td width="40%" align="center">
+      <a href="https://youtu.be/mtLloEvrQAE">
+        <img src="https://img.youtube.com/vi/mtLloEvrQAE/maxresdefault.jpg" alt="Inner Self 58s 1080p YouTube Demo" />
+      </a>
+      <br />
+      <sub><b>58s 1080p Walkthrough &amp; Reddit Postcard</b> — Click thumbnail to watch on YouTube.</sub>
+    </td>
+  </tr>
+</table>
 
 <br />
 
